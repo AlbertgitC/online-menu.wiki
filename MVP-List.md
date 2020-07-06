@@ -1,6 +1,6 @@
 Online-Menu is an online template for local business to easily put their menu items online.
 
-### 1. Host On AWS
+### 1. Host On AWS (Serverless)
 
 ### 2. New account creation(vendor, customer), login, and guest login
 * Users can sign up, sign in, log out

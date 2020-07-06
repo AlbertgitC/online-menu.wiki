@@ -59,6 +59,7 @@ price|integer|not null
 picture|string|
 category|string|
 description|string|
+stocks|integer|
 created_at|datetime|not null
 updated_at|datetime|not null
 * `business_id` references `business`
